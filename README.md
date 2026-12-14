@@ -1,41 +1,48 @@
-# Sistema de Gerenciamento de Biblioteca
+# 📚 Sistema de Gerenciamento de Biblioteca
 
-Programa simples em Python, feito para rodar no terminal, que gerencia o acervo de uma biblioteca. Ele guarda o título e o autor de cada livro, mostra quais estão disponíveis ou emprestados e registra para quem cada livro foi emprestado.
+Aplicação de linha de comando desenvolvida em **Python** para praticar lógica de programação, organização de dados e persistência em arquivos.
 
-## Funcionalidades
+O programa permite manter um pequeno acervo, acompanhar a disponibilidade dos livros e registrar empréstimos e devoluções.
 
-- **Cadastrar livro:** com código, título e autor. O código não pode se repetir, e título e autor não podem ficar vazios.
-- **Listar livros:** mostra todos os livros com o status de cada um (disponível ou emprestado para quem).
-- **Emprestar livro:** registra o nome de quem pegou o livro.
-- **Devolver livro:** o livro volta a ficar disponível.
-- **Salvamento automático:** os livros ficam guardados em arquivo, então não se perdem quando o programa é fechado.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Interface](https://img.shields.io/badge/Interface-CLI-555555)
 
-## Como executar
+## ✨ Funcionalidades
 
-É preciso ter o Python 3 instalado. O programa usa só bibliotecas que já vêm com o Python, então não precisa instalar mais nada.
+- Cadastrar livros com código, título e autor.
+- Impedir códigos duplicados e campos vazios.
+- Listar o acervo e consultar a situação de cada livro.
+- Registrar empréstimos e identificar quem está com o livro.
+- Registrar devoluções.
+- Salvar os dados automaticamente em arquivo JSON.
+
+## 🛠️ Tecnologias e conceitos
+
+- Python 3
+- Módulos `json` e manipulação de arquivos
+- Funções, condicionais e estruturas de repetição
+- Validação de entradas
+- Persistência local de dados
+
+## ▶️ Como executar
+
+1. Instale o Python 3.
+2. Clone este repositório.
+3. No terminal, acesse a pasta do projeto e execute:
 
 ```bash
 python biblioteca.py
 ```
 
-## Como os dados são guardados
+O arquivo `biblioteca.json` é criado automaticamente para armazenar os registros.
 
-Os livros são salvos no arquivo `biblioteca.json`, que é criado sozinho na pasta do programa. Ele é gravado a cada cadastro, empréstimo ou devolução (função `salvar_livros`, com `json.dump`) e lido quando o programa abre (função `carregar_livros`, com `json.load`).
+## 📖 Aprendizados
 
-## O que aprendi
+Este projeto ajudou a praticar persistência de dados e validação de entradas. Durante os ajustes, foram considerados detalhes como remover espaços extras com `.strip()` e preservar caracteres acentuados no JSON com `ensure_ascii=False`.
 
-Precisei rodar o código várias vezes para perceber que faltavam alguns acabamentos. Dois exemplos:
+## ℹ️ Sobre
 
-- `ensure_ascii=False`, para o arquivo guardar as letras com acento do jeito que são, sem trocá-las por códigos.
-- `.strip()`, para não aceitar campos vazios ou só com espaços, o que deixaria cadastrar um livro com título em branco.
+Projeto de estudo desenvolvido durante minha formação em Engenharia de Software. O foco é exercitar fundamentos de Python; não se trata de um sistema de biblioteca pronto para produção.
 
-## Observações
-
-- O código do livro é guardado como número, então `001` é salvo como `1`.
-
-## Autora
-
-Gabriele Moreira Pereira
-
-- LinkedIn: [linkedin.com/in/gabrielemoreirapereira](https://www.linkedin.com/in/gabrielemoreirapereira)
-- GitHub: [gabrielemra](https://github.com/gabrielemra)
+---
+**Autoria:** [Gabriele Moreira Pereira](https://github.com/gabrielemra)
